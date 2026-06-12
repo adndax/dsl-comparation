@@ -1,0 +1,17 @@
+{
+  "name": "todo-list-framework-comparison",
+  "private": true,
+  "version": "1.0.0",
+  "description": "The same Todo List component implemented in React, Vue, and Svelte with Vite.",
+  "scripts": {
+    "dev:react": "npm --workspace react-todo run dev",
+    "dev:vue": "npm --workspace vue-todo run dev",
+    "dev:svelte": "npm --workspace svelte-todo run dev",
+    "build": "npm --workspaces run build"
+  },
+  "workspaces": [
+    "react-todo",
+    "vue-todo",
+    "svelte-todo"
+  ]
+}
